@@ -1,0 +1,6 @@
+{
+  "name": "ResearchMind AI",
+  "description": "Autonomous AI Research Scientist for academic paper discovery, PDF extraction, methodology comparison, gap analysis, controlled ML experimentation, and cited report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
